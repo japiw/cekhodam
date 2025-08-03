@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Check Khodam</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="content">
+        <div class="header-container">
+            <div class="bola-kristal">🔮</div>
+            <h1>Check Khodam</h1>
+        </div>
+        <p>Cek khodam dalam dirimu ꧁✮..🧿☽..✮꧂</p>
+
+        <form class="search-form" id="form-khodam">
+          <input type="text" id="search" placeholder="Masukkan namamu..." />
+          <button id="btn-search" type="submit">Cek Sekarang</button>
+        </form>
+
+        <div class="hasil-khodam" id="result-container">
+          <p id="result" class="Belum dicek"...></p>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>🔧 Buatan oleh <strong>Javier Randy</strong> &copy; 2025</p>
+    </footer>
+
+    <audio id="bg-audio">
+        <source src="Scary.mp3" type="audio/mpeg">
+        Browser kamu tidak mendukung elemen audio.
+      </audio>
+  
+      <script>
+        document.addEventListener('click', function () {
+          const audio = document.getElementById('bg-audio');
+          if (audio.paused) {
+            audio.play().catch(() => {});
+          }
+        }, { once: true });
+      </script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
